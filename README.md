@@ -21,10 +21,12 @@ This project analyzes **110 valid food delivery orders** extracted from my perso
   * 6 rows over 1,000 TL were misparsed as `1.04–1.72 TL` due to Turkish thousand-separator dots (e.g., `1.150,00 TL`) and were excluded from spend calculations (**104 valid spend records**; mean = **424.08 TL**, median = **397.50 TL**).
 
 ## 5. Repository Structure
-* `data/yemeksepeti_siparisler_temiz.csv` — Cleaned, anonymized order dataset
-* `src/parse_yemeksepeti.py` — Script used to parse the Gmail `.mbox` archive
-* `notebooks/01_eda_and_hypothesis_testing.ipynb` — Full EDA, visualizations, and statistical tests
-* `images/` — Exported figures embedded below
+* `yemeksepeti_siparisler_temiz.csv` — Cleaned, anonymized order dataset
+* `parse_yemeksepeti.py` — Script used to parse the Gmail `.mbox` archive
+* `generate_charts.py` — Script to generate EDA and hypothesis test visualizations
+* `01_eda_and_hypothesis_testing.ipynb` — Full EDA, summary statistics, and statistical tests
+* `images/` — Exported `.png` figures embedded below
+
 
 ## 6. Visualizations
 ### Top 8 Most-Ordered Restaurants

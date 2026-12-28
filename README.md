@@ -1,4 +1,3 @@
-# DSA210-Project-Berkay-Unlu
 # Behavioral Analysis of Personal Yemeksepeti Orders (2025–2026)
 
 ## 1. Project Overview

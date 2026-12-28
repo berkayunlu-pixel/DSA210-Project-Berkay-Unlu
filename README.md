@@ -27,4 +27,14 @@ This project analyzes **110 valid food delivery orders** extracted from my perso
 * `images/` — Exported figures embedded below
 
 ## 6. Visualizations
-*(Charts will be added in the next commit.)*
+### Top 8 Most-Ordered Restaurants
+![Top Restaurants](images/top_restaurants.png)
+
+### Late-Night Food Category Shift
+![Late-Night Category Shift](images/hourly_category_shift.png)
+
+### Habit Loop: Consecutive Same-Restaurant Repeat Test
+![Streak Permutation Test](images/streak_permutation_test.png)
+
+### Weekday Routine vs. Weekend Exploration
+![Weekday vs Weekend](images/weekday_vs_weekend.png)

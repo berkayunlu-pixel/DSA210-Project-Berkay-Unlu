@@ -27,6 +27,15 @@ This project analyzes **110 valid food delivery orders** extracted from my perso
 * `01_eda_and_hypothesis_testing.ipynb` — Full EDA, summary statistics, and statistical tests
 * `images/` — Exported `.png` figures embedded below
 
+## Hypothesis Testing Summary
+
+| Hypothesis | Statistical Test | Result | Verdict |
+| :--- | :--- | :--- | :--- |
+| **H₁: Habit Loop / Streak Effect**<br>Ordering from a restaurant increases the chance the very next order is from the same restaurant. | Monte Carlo Permutation Test (10,000 iterations) | Observed: **16.51%** (`18/109`) vs. Baseline: **6.31%** (`p < 0.0001`) | **Supported (Reject H₀)** |
+| **H₂: Late-Night Category Shift**<br>Food category choices depend on whether an order is placed late at night (`00:00–04:59`). | Chi-Square (χ²) Test of Independence | χ² = **17.84**, `dof = 4`, `p = 0.0013` | **Supported (Reject H₀)** |
+| **H₃a: Weekday vs. Weekend Spend**<br>Basket size (`total_amount_tl`) differs between weekdays and weekends. | Mann-Whitney U Test | *U* = **1235.0**, `p = 0.2114`<br>(Median: **390.00 TL** weekday vs. **431.00 TL** weekend) | **Not Supported (Fail to reject H₀)** |
+| **H₃b: Weekday vs. Weekend Loyalty**<br>Consecutive repeat-restaurant rate differs between weekdays and weekends. | Fisher's Exact Test | **18/81 (22.2%)** weekday vs. **0/28 (0.0%)** weekend (`p = 0.0058`) | **Supported (Reject H₀)** |
+
 
 ## 6. Visualizations
 ### Top 8 Most-Ordered Restaurants
